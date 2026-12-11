@@ -343,3 +343,6 @@ button:focus-visible, textarea:focus-visible, select:focus-visible { outline: 2p
 .update-progress { display: grid; grid-template-columns: minmax(0,1fr) 55px; align-items: center; gap: 10px; color: var(--text-muted); font-size: 11px; font-variant-numeric: tabular-nums; }
 .update-progress progress { display: block; grid-column: 1; }
 .update-progress small { grid-column: 2; grid-row: 1; text-align: right; }
+
+.update-test-success { margin: 0; color: #15803d; font-size: 15px; font-weight: 700; }
+:root.dark .update-test-success { color: #4ade80; }
