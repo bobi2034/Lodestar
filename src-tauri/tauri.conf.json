@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Lodestar",
+  "version": "0.2.0",
+  "identifier": "com.lodestar.app",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "plugins": {
+    "updater": {
+      "active": true,
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IEE0ODQxMUQxMDUyMEU4NUQKUldSZDZDQUYwUkdFcE11TGwvdURNUUpwYStkS3QwTEtqZUt0aWtPRDdSMHlsVEhEZnBQcnV5QUUK",
+      "endpoints": [
+        "https://github.com/bobi2034/Lodestar/releases/latest/download/latest.json"
+      ]
+    }
+  },
+  "app": {
+    "windows": [
+      { "title": "Lodestar", "width": 900, "height": 760, "minWidth": 520, "minHeight": 600, "resizable": true, "dragDropEnabled": false, "additionalBrowserArgs": "--disable-background-timer-throttling --disable-renderer-backgrounding --disable-backgrounding-occluded-windows" }
+    ],
+    "security": { "csp": null }
+  },
+  "bundle": {
+    "active": true,
+    "createUpdaterArtifacts": true,
+    "targets": "all",
+    "shortDescription": "面向编程初学者的智能学习助手",
+    "longDescription": "Lodestar 通过代码截图、区域录屏和对话提供易懂的编程学习指导，并支持本地历史记录与错题整理。",
+    "icon": ["icons/icon.png", "icons/icon.ico"],
+    "windows": {
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": ["SimpChinese"],
+        "displayLanguageSelector": false
+      },
+      "webviewInstallMode": {
+        "type": "embedBootstrapper",
+        "silent": true
+      }
+    }
+  }
+}
