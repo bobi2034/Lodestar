@@ -52,7 +52,8 @@ jobs:
         env:
           SIGNING_KEY: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY }}
           SIGNING_PASSWORD: ${{ secrets.TAURI_SIGNING_PRIVATE_KEY_PASSWORD }}
-        run: node -e "for (const name of ['VITE_OPENAI_API_URL','VITE_OPENAI_MODEL','SIGNING_KEY','SIGNING_PASSWORD']) if (!process.env[name]?.trim()) throw new Error('A required GitHub repository variable or Actions secret is missing: ' + name)"
+        run: |
+          node -e "for (const name of ['VITE_OPENAI_API_URL','VITE_OPENAI_MODEL','SIGNING_KEY','SIGNING_PASSWORD']) if (!process.env[name]?.trim()) throw new Error('A required GitHub repository variable or Actions secret is missing: ' + name)"
 
       - name: Build and publish signed draft release
         uses: tauri-apps/tauri-action@v0
