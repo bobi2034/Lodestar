@@ -316,7 +316,7 @@ export default function App() {
         <p className="profile-help">更改自动保存在本机，并随下次提问发送给导师。</p>
         {profileError && <p role="alert">{profileError}</p>}
         <div className="profile-dialog-footer"><span>{learnerProfile.length}/1200</span><button type="button" className="profile-save-button" onClick={() => setSettingsOpen(false)}>完成</button></div>
-        <p className="update-test-success">✨ v0.2.1 自动更新测试成功！</p>
+        <p className="update-test-success">✨ v0.2.2 自动更新测试成功！</p>
       </dialog>
     </main>
     {splashVisible && <SplashScreen onDone={finishSplash} />}

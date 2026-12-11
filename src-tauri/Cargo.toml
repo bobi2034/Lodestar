@@ -1,6 +1,6 @@
 [package]
 name = "lodestar"
-version = "0.2.0"
+version = "0.2.2"
 description = "Lodestar programming learning mentor"
 authors = ["you"]
 edition = "2021"
